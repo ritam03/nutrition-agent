@@ -1,0 +1,66 @@
+{
+  "_about": "Foods built from USDA ingredients where INDB is missing or implausible. Each lists the grams of each ingredient that end up in the food (fried items: only the oil actually absorbed) and the cooked yield in grams. 'water' adds weight but no nutrients. PROVISIONAL: for the dietitian review.",
+  "chai": {
+    "name": "Tea with milk and sugar",
+    "yield_g": 150,
+    "ingredients": [["water", 75], ["usda:171265", 75], ["usda:169655", 8]],
+    "note": "Half milk, half water, about 2 tsp sugar per cup"
+  },
+  "chai_no_sugar": {
+    "name": "Tea with milk, no sugar",
+    "yield_g": 150,
+    "ingredients": [["water", 75], ["usda:171265", 75]]
+  },
+  "coffee_milk": {
+    "name": "Coffee with milk and sugar",
+    "yield_g": 160,
+    "ingredients": [["usda:171265", 120], ["water", 30], ["usda:169655", 8], ["usda:171893", 2]]
+  },
+  "poori": {
+    "name": "Poori",
+    "yield_g": 40,
+    "ingredients": [["usda:168893", 30], ["water", 15], ["usda:171411", 6]],
+    "note": "About 15% oil absorbed by the finished poori"
+  },
+  "luchi": {
+    "name": "Luchi",
+    "yield_g": 35,
+    "ingredients": [["usda:168894", 25], ["water", 12], ["usda:171411", 6]]
+  },
+  "bhatura": {
+    "name": "Bhatura",
+    "yield_g": 80,
+    "ingredients": [["usda:168894", 50], ["usda:171284", 10], ["water", 20], ["usda:171411", 10]]
+  },
+  "samosa": {
+    "name": "Aloo samosa",
+    "yield_g": 95,
+    "ingredients": [["usda:168894", 25], ["water", 8], ["usda:170440", 50], ["usda:170420", 10], ["usda:171411", 14]],
+    "note": "4 g oil in the dough plus 10 g absorbed in frying"
+  },
+  "pakora": {
+    "name": "Onion pakora",
+    "yield_g": 80,
+    "ingredients": [["usda:174288", 30], ["usda:170000", 40], ["water", 15], ["usda:171411", 12]]
+  },
+  "medu_vada": {
+    "name": "Medu vada",
+    "yield_g": 50,
+    "ingredients": [["usda:174259", 25], ["water", 30], ["usda:171411", 8]]
+  },
+  "dosa": {
+    "name": "Plain dosa",
+    "yield_g": 70,
+    "ingredients": [["usda:168877", 30], ["usda:174259", 10], ["water", 45], ["usda:171411", 3]]
+  },
+  "mishti_doi": {
+    "name": "Mishti doi",
+    "yield_g": 112,
+    "ingredients": [["usda:171284", 100], ["usda:169655", 12]]
+  },
+  "sweet_lassi": {
+    "name": "Sweet lassi",
+    "yield_g": 215,
+    "ingredients": [["usda:171284", 150], ["usda:169655", 15], ["water", 50]]
+  }
+}

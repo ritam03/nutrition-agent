@@ -24,6 +24,7 @@ out/
 # Data: raw food databases are downloaded, not committed
 data/raw/*
 !data/raw/.gitkeep
+data/processed/
 
 # OS / editors
 .DS_Store

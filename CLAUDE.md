@@ -8,7 +8,8 @@ Product decisions and provisional values: docs/decisions.md.
 - Hard limits (never bypass, always tested): calorie floor 1200 kcal women / 1500 kcal men (and "other"); loss <= 1% body weight per week; deficit <= 25% of TDEE and <= 1000 kcal/day; if a goal is unsafe, extend the deadline.
 - BMI bands for Asian Indians: normal 18.0-22.9, overweight 23.0-24.9, obese >= 25. BMI >= 35 is referred before any deficit; BMI < 18.0 cannot lose weight.
 - Users under 18, pregnant, or with listed conditions or medicines get a referral, not a calorie plan.
-- Nutrient values come only from the foods table (INDB, IFCT, USDA, confirmed user foods).
+- Nutrient values come only from the foods table (INDB, IFCT, USDA, composites of those, confirmed user foods). Never type a nutrient value into code or a prompt.
+- A core food never points at an INDB record flagged by quality checks; fooddb-build fails if it does. INDB data is downloaded at build time, never committed.
 - Any change to a formula or constant in packages/engine bumps FORMULA_VERSION.
 
 ## Product process
@@ -20,11 +21,14 @@ Product decisions and provisional values: docs/decisions.md.
 - apps/web: Next.js + TypeScript + Tailwind, PWA
 - apps/api: FastAPI + Pydantic + SQLAlchemy + Alembic, PostgreSQL, Redis jobs
 - packages/engine: pure Python, no I/O, pytest (+ hypothesis), coverage >= 95%
+- packages/fooddb: food data import, quality checks, curated core list (data/), portions, search, meal-text parser
 - Python workspace managed by uv (root pyproject.toml). Node app managed by npm in apps/web.
 - Voice (from M7): Pipecat; keep the voice provider behind one interface
 
 ## Commands
 - `uv sync --all-packages` then `uv run pytest packages/engine` / `uv run pytest apps/api`
+- `uv run fooddb-download && uv run fooddb-build` then `uv run pytest packages/fooddb`
+- `uv run fooddb-build --usda-snapshot` after adding a USDA food to the curated data
 - `uv run ruff check .`
 - `cd apps/web && npm run dev` / `npm run lint` / `npm run build`
 - `docker compose up` runs Postgres, Redis, API and web locally

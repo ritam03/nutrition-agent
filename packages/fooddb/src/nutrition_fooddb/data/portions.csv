@@ -1,0 +1,86 @@
+scope,unit,grams,note
+*,g,1,
+*,ml,1,Water density; fats and sugar override tsp and tbsp below
+*,tsp,5,
+*,tbsp,15,
+*,katori,150,Standard katori ~150 ml
+*,bowl,150,Treated as a katori: most users mean a katori-sized bowl
+*,cup,150,Tea cup
+*,glass,250,
+*,ladle,75,Karchi
+*,handful,30,
+*,bottle,330,
+*,peg,30,
+group:rice,katori,130,Cooked rice is lighter per katori
+group:rice,bowl,130,
+group:rice,plate,250,
+group:rice,ladle,65,
+group:dry_veg,katori,120,Dry sabzi is lighter per katori than curry
+group:dry_veg,bowl,120,
+group:dry_veg,ladle,60,
+group:breakfast,plate,200,
+group:salad_raita,katori,120,
+group:nuts,handful,25,
+group:fat,tsp,4.6,Oil and ghee are ~0.92 g/ml
+group:fat,tbsp,13.8,
+group:sugar,tsp,4.2,
+group:sugar,tbsp,12.5,
+group:alcohol,glass,150,Wine glass
+food:roti,piece,40,Medium roti
+food:plain_paratha,piece,80,
+food:aloo_paratha,piece,120,
+food:gobi_paratha,piece,120,
+food:paneer_paratha,piece,120,
+food:methi_paratha,piece,50,
+food:naan,piece,90,
+food:makki_roti,piece,85,
+food:poori,piece,30,
+food:luchi,piece,20,
+food:bhatura,piece,80,
+food:bread_white,slice,25,
+food:bread_brown,slice,28,
+food:idli,piece,40,
+food:dosa,piece,70,
+food:masala_dosa,piece,200,
+food:uttapam,piece,120,
+food:moong_cheela,piece,80,
+food:dhokla,piece,30,
+food:veg_sandwich,piece,60,
+food:paneer_tikka,piece,30,
+food:tandoori_chicken,piece,100,Edible leg piece
+food:seekh_kebab,piece,40,
+food:fish_tikka,piece,35,
+food:boiled_egg,piece,50,
+food:fried_egg,piece,46,
+food:egg_bhurji,piece,60,One egg
+food:omelette,piece,60,One egg
+food:egg_white,piece,33,
+food:samosa,piece,90,
+food:pakora,piece,20,
+food:medu_vada,piece,50,
+food:rasgulla,piece,50,
+food:besan_ladoo,piece,40,
+food:banana,piece,100,Edible part of a medium banana
+food:apple,piece,180,
+food:mango,piece,200,Edible part of a medium mango
+food:orange,piece,130,
+food:guava,piece,100,
+food:almonds,piece,1.2,
+food:cashews,piece,1.5,
+food:walnuts,piece,2.5,
+food:cucumber,piece,150,
+food:tomato,piece,100,
+food:onion,piece,110,
+food:carrot,piece,60,
+food:boiled_potato,piece,150,
+food:sweet_potato,piece,130,
+food:instant_noodles,packet,70,
+food:potato_chips,packet,50,
+food:flaxseed,tbsp,10,
+food:chia,tbsp,12,
+food:honey,tsp,7,
+food:honey,tbsp,21,
+food:fish_rohu,piece,60,One curry piece of fish
+food:chicken_breast,piece,120,
+food:mutton_lean,piece,30,One curry piece of mutton
+food:prawns,piece,10,

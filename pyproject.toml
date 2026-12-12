@@ -4,10 +4,11 @@ version = "0.0.0"
 requires-python = ">=3.11"
 
 [tool.uv.workspace]
-members = ["packages/engine", "apps/api"]
+members = ["packages/engine", "packages/fooddb", "apps/api"]
 
 [tool.uv.sources]
 nutrition-engine = { workspace = true }
+nutrition-fooddb = { workspace = true }
 
 [dependency-groups]
 dev = [

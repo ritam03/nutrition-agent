@@ -1,0 +1,159 @@
+id,name,source_ref,group,default_unit,aliases,note
+roti,Roti / chapati,indb:ASC096,bread,piece,roti|chapati|chapatti|phulka|fulka|rotli|ruti|रोटी|चपाती|फुलका|রুটি,
+plain_paratha,Plain paratha,indb:ASC097,bread,piece,paratha|parantha|plain paratha|porota|parotta|पराठा|পরোটা,
+aloo_paratha,Aloo paratha,indb:ASC098,bread,piece,aloo paratha|potato paratha|आलू पराठा|আলু পরোটা,
+gobi_paratha,Gobi paratha,indb:ASC100,bread,piece,gobi paratha|cauliflower paratha|गोभी पराठा,
+paneer_paratha,Paneer paratha,indb:ASC105,bread,piece,paneer paratha|पनीर पराठा,
+methi_paratha,Methi paratha / thepla,indb:BFP110,bread,piece,methi paratha|thepla|methi thepla|मेथी पराठा|थेपला,
+naan,Naan,indb:ASC142,bread,piece,naan|nan|नान,
+makki_roti,Makki ki roti,indb:ASC150,bread,piece,makki roti|makki ki roti|मक्की की रोटी,
+poori,Poori,comp:poori,bread,piece,poori|puri|पूरी|पुरी,Composite: INDB value assumes all frying oil is eaten
+luchi,Luchi,comp:luchi,bread,piece,luchi|लूची|লুচি,Composite
+bhatura,Bhatura,comp:bhatura,bread,piece,bhatura|bhature|भटूरा,Composite: INDB value assumes all frying oil is eaten
+bread_white,White bread,usda:174924,bread,slice,bread|white bread|bread slice|ब्रेड|পাউরুটি|pauruti,
+bread_brown,Brown / whole wheat bread,usda:172688,bread,slice,brown bread|whole wheat bread|atta bread|ब्राउन ब्रेड,
+rice,Plain boiled rice,indb:ASC113,rice,katori,rice|chawal|bhaat|bhat|plain rice|steamed rice|boiled rice|चावल|भात|ভাত,
+brown_rice,Brown rice,usda:169704,rice,katori,brown rice|ब्राउन राइस,
+jeera_rice,Jeera rice,indb:BFP134,rice,katori,jeera rice|zeera rice|cumin rice|jeera pulao|जीरा राइस,
+veg_pulao,Vegetable pulao,indb:ASC115,rice,katori,pulao|pulav|veg pulao|vegetable pulao|पुलाव|পোলাও|polao,
+matar_pulao,Peas pulao,indb:BFP136,rice,katori,matar pulao|peas pulao|मटर पुलाव,
+veg_biryani,Vegetable biryani,indb:ASC123,rice,plate,veg biryani|vegetable biryani|biryani|बिरयानी|বিরিয়ানি,
+mutton_biryani,Mutton biryani,indb:ASC122,rice,plate,mutton biryani|chicken biryani|non veg biryani|मटन बिरयानी,Also used for chicken biryani until a specific entry is reviewed
+curd_rice,Curd rice,indb:ASC126,rice,katori,curd rice|dahi chawal|thayir sadam|दही चावल,
+lemon_rice,Lemon rice,indb:ASC124,rice,katori,lemon rice|chitranna|nimbu chawal,
+khichdi,Khichdi,indb:BFP144,rice,katori,khichdi|khichri|khichuri|खिचड़ी|খিচুড়ি,
+fried_rice,Fried rice,indb:ASC129,rice,plate,fried rice|chinese fried rice|फ्राइड राइस,
+veg_chowmein,Vegetable chowmein,indb:ASC134,rice,plate,chowmein|chow mein|hakka noodles|noodles|चाऊमीन,
+instant_noodles,Instant noodles (dry),usda:171177,snack,packet,maggi|instant noodles|ramen|मैगी,Packet = 70 g dry
+dal,Dal (mixed),indb:ASC155,dal,katori,dal|daal|dhal|mixed dal|dal tadka|dal fry|tadka dal|दाल|ডাল,Default when the dal type is not given
+moong_dal,Moong dal,indb:ASC151,dal,katori,moong dal|mung dal|yellow moong dal|dhuli moong|मूंग दाल|মুগ ডাল|mug dal,
+masoor_dal,Masoor dal,indb:ASC157,dal,katori,masoor dal|masur dal|red lentil|मसूर दाल|মুসুর ডাল|musur dal,
+urad_dal,Urad dal,indb:ASC152,dal,katori,urad dal|udad dal|उड़द दाल|biulir dal|বিউলির ডাল,
+chana_dal,Chana dal,indb:OSR142,dal,katori,chana dal|channa dal|cholar dal|चना दाल|ছোলার ডাল,
+arhar_dal,Arhar / toor dal,indb:BFP172,dal,katori,arhar dal|toor dal|tur dal|tuvar dal|अरहर दाल|तूर दाल|arhar dal palak,INDB entry includes some spinach
+whole_moong,Whole moong dal,indb:ASC156,dal,katori,whole moong|sabut moong|green moong dal|साबुत मूंग,
+dal_makhani,Dal makhani,indb:OSR139,dal,katori,dal makhani|maa ki dal|दाल मखनी,
+rajma,Rajma,indb:ASC165,dal,katori,rajma|rajmah|kidney beans curry|राजमा,
+chole,Chole / chickpea curry,indb:ASC162,dal,katori,chole|chhole|chana masala|chickpea curry|kabuli chana|safed chana|छोले|ছোলা,
+kala_chana,Kala chana curry,indb:ASC161,dal,katori,kala chana|black chana|kale chane|काला चना,
+sambar,Sambar,indb:ASC167,dal,katori,sambar|sambhar|सांभर,
+aloo_gobi,Aloo gobi,indb:ASC171,dry_veg,katori,aloo gobi|aloo gobhi|potato cauliflower|आलू गोभी|আলু ফুলকপি,
+aloo_matar,Aloo matar,indb:ASC190,curry_veg,katori,aloo matar|aloo mutter|आलू मटर,
+aloo_sabzi,Aloo sabzi,indb:BFP239,curry_veg,katori,aloo sabzi|aloo ki sabzi|potato curry|aloo curry|आलू की सब्जी|আলুর তরকারি|alur torkari,
+sookhe_aloo,Dry aloo / aloo bhaja style,indb:ASC178,dry_veg,katori,sookhe aloo|dry aloo|jeera aloo|aloo bhujia|सूखे आलू,
+bhindi,Bhindi sabzi,indb:BFP269,dry_veg,katori,bhindi|okra|lady finger|bhindi sabzi|bhindi fry|भिंडी|ঢেঁড়স|dharosh,
+baingan_bharta,Baingan bharta,indb:ASC177,dry_veg,katori,baingan bharta|brinjal bharta|begun pora|बैंगन भर्ता|বেগুন পোড়া,
+cabbage_matar,Cabbage matar,indb:ASC173,dry_veg,katori,cabbage|patta gobhi|bandh gobhi|cabbage sabzi|पत्ता गोभी|বাঁধাকপি|bandhakopi,
+mixed_veg,Mixed vegetable sabzi,indb:BFP276,dry_veg,katori,mixed veg|mix veg|mixed vegetable|sabzi|sabji|subzi|tarkari|torkari|सब्जी|सब्ज़ी|তরকারি,Default when the vegetable is not given
+aloo_methi,Aloo methi,indb:ASC175,dry_veg,katori,aloo methi|methi aloo|आलू मेथी,
+palak_aloo,Palak aloo,indb:BFP257,curry_veg,katori,palak aloo|aloo palak|पालक आलू,
+beans_sabzi,Beans sabzi,indb:ASC179,dry_veg,katori,beans|beans sabzi|french beans|beans poriyal|thoran|बीन्स,
+shimla_mirch_aloo,Capsicum aloo,indb:ASC172,dry_veg,katori,shimla mirch|capsicum|capsicum aloo|शिमला मिर्च,
+mushroom_matar,Mushroom matar,indb:BFP205,curry_veg,katori,mushroom|mushroom matar|मशरूम,
+soya_chunks_curry,Soya chunks curry,indb:BFP206,curry_veg,katori,soya chunks|soya curry|nutrela|nutrinugget|सोया चंक्स,
+palak_paneer,Palak paneer,indb:ASC215,curry_veg,katori,palak paneer|saag paneer|पालक पनीर,
+matar_paneer,Matar paneer,indb:ASC191,curry_veg,katori,matar paneer|mutter paneer|मटर पनीर,
+paneer_curry,Paneer curry,indb:ASC195,curry_veg,katori,paneer curry|paneer masala|kadai paneer|पनीर करी,
+paneer_butter_masala,Paneer butter masala,indb:ASC222,curry_veg,katori,paneer butter masala|paneer makhani|shahi paneer|पनीर बटर मसाला,
+paneer_tikka,Paneer tikka,indb:ASC381,snack,piece,paneer tikka|paneer shashlik|पनीर टिक्का,
+chicken_curry,Chicken curry,indb:ASC240,nonveg_curry,katori,chicken curry|chicken|murgh curry|chicken masala|चिकन करी|মুরগির ঝোল|murgir jhol|chicken jhol,
+butter_chicken,Butter chicken,indb:ASC242,nonveg_curry,katori,butter chicken|murgh makhani|बटर चिकन,
+tandoori_chicken,Tandoori chicken,indb:ASC241,nonveg_curry,piece,tandoori chicken|chicken tikka|तंदूरी चिकन,
+egg_curry,Egg curry,indb:BFP240,nonveg_curry,katori,egg curry|anda curry|dimer jhol|dimer curry|अंडा करी|ডিমের ঝোল,
+fish_curry,Fish curry,indb:ASC246,nonveg_curry,katori,fish curry|machli curry|मछली करी,
+macher_jhol,Bengali fish curry (macher jhol),indb:BFP223,nonveg_curry,katori,macher jhol|maacher jhol|machher jhol|bengali fish curry|machh|maach|মাছের ঝোল|মাছ,
+prawn_curry,Prawn curry,indb:BFP230,nonveg_curry,katori,prawn curry|jhinga curry|chingri|chingri malaikari|झींगा करी|চিংড়ি,
+mutton_curry,Mutton curry,indb:ASC234,nonveg_curry,katori,mutton curry|mutton|goat curry|kosha mangsho|mangsho|मटन करी|মাংস|মটন,
+mutton_korma,Mutton korma,indb:BFP194,nonveg_curry,katori,mutton korma|korma|मटन कोरमा,
+keema_matar,Keema matar,indb:ASC229,nonveg_curry,katori,keema|keema matar|kheema|कीमा,
+seekh_kebab,Seekh kebab,indb:BFP199,nonveg_curry,piece,seekh kebab|kebab|kabab|सीख कबाब,
+fish_tikka,Fish tikka / tandoori fish,indb:ASC252,nonveg_curry,piece,tandoori fish|fish tikka|grilled fish,
+chicken_breast,Chicken breast (cooked),usda:171477,meat_fish,g,chicken breast|grilled chicken|boiled chicken|chicken breast cooked,
+chicken_thigh,Chicken thigh (cooked),usda:172388,meat_fish,g,chicken thigh|chicken leg,
+mutton_lean,Mutton (lean cooked),usda:172516,meat_fish,g,lean mutton|mutton pieces|lamb,
+fish_rohu,Fish (rohu / katla type),usda:174185,meat_fish,g,rohu|rui|katla|catla|carp|fish|fish piece|मछली|রুই|কাতলা,USDA carp as the closest freshwater fish
+prawns,Prawns (cooked),usda:175180,meat_fish,g,prawns|shrimp|jhinga|chingri maach,
+boiled_egg,Boiled egg,usda:173424,egg,piece,egg|boiled egg|anda|ubla anda|dim|deem|egg boiled|अंडा|उबला अंडा|ডিম|ডিম সেদ্ধ,
+fried_egg,Fried egg,usda:173423,egg,piece,fried egg|half fry|egg fry|bull's eye|अंडा फ्राई|ডিম ভাজা|dim bhaja,
+egg_bhurji,Egg bhurji / scrambled egg,usda:172187,egg,piece,egg bhurji|anda bhurji|scrambled egg|अंडा भुर्जी,Piece = one egg
+omelette,Omelette,indb:ASC061,egg,piece,omelette|omelet|omlet|amlet|anda omelette|ऑमलेट|অমলেট|mamlet,Piece = one-egg omelette
+egg_white,Egg white,usda:172183,egg,piece,egg white|anda safedi|अंडे की सफेदी,
+poha,Poha,indb:BFP045,breakfast,plate,poha|pohe|chiwda|chire|chira|aval|पोहा|চিঁড়ে,
+upma,Upma,indb:BFP039,breakfast,katori,upma|rava upma|suji upma|उपमा,
+idli,Idli,indb:ASC144,breakfast,piece,idli|idly|इडली|ইডলি,
+dosa,Plain dosa,comp:dosa,breakfast,piece,dosa|plain dosa|dosai|डोसा|ধোসা,Composite: INDB plain dosa is implausibly energy-dense
+masala_dosa,Masala dosa,indb:ASC146,breakfast,piece,masala dosa|मसाला डोसा,
+uttapam,Uttapam,indb:BFP152,breakfast,piece,uttapam|uthappam|उत्तपम,
+moong_cheela,Moong dal cheela,indb:BFP046,breakfast,piece,cheela|chilla|moong cheela|moong dal chilla|pesarattu|चीला,
+oats_porridge,Oats porridge,indb:ASC050,breakfast,katori,oats|oatmeal|oats porridge|ओट्स,
+daliya,Daliya (sweet),indb:ASC047,breakfast,katori,daliya|dalia|broken wheat porridge|दलिया,
+cornflakes_milk,Cornflakes with milk,indb:ASC051,breakfast,katori,cornflakes|corn flakes|cornflakes with milk,
+dhokla,Dhokla,indb:ASC474,snack,piece,dhokla|khaman|ढोकला,
+veg_sandwich,Vegetable sandwich,indb:BFP455,snack,piece,sandwich|veg sandwich|सैंडविच,Piece = one sandwich triangle portion
+pav_bhaji,Pav bhaji (bhaji only),indb:OSR112,snack,katori,pav bhaji|bhaji|पाव भाजी,Pav counted separately as bread
+muri,Puffed rice (muri),usda:173912,snack,katori,muri|murmura|puffed rice|kurmura|मुरमुरा|মুড়ি,
+potato_chips,Potato chips,usda:169677,snack,packet,chips|potato chips|wafers|chips packet|चिप्स,Packet = 50 g
+samosa,Samosa,comp:samosa,fried_snack,piece,samosa|aloo samosa|singara|shingara|समोसा|সিঙ্গারা,Composite: INDB value assumes all frying oil is eaten
+pakora,Pakora,comp:pakora,fried_snack,piece,pakora|pakoda|bhajiya|bhaji pakora|onion pakora|beguni|telebhaja|पकोड़ा|पकौड़ा|তেলেভাজা,Composite
+medu_vada,Medu vada,comp:medu_vada,fried_snack,piece,vada|medu vada|vadai|wada|वड़ा,Composite: INDB value assumes all frying oil is eaten
+milk,Milk (full cream),usda:171265,dairy,glass,full cream milk|whole milk|doodh|dudh|milk|दूध|দুধ,Default milk
+milk_toned,Toned milk,usda:171267,dairy,glass,toned milk|2% milk,
+milk_skim,Skimmed / double toned milk,usda:170872,dairy,glass,skimmed milk|skim milk|double toned milk|low fat milk,
+curd,Curd / dahi,usda:171284,dairy,katori,curd|dahi|yogurt|yoghurt|plain curd|दही|দই|doi,
+mishti_doi,Mishti doi (sweet curd),comp:mishti_doi,dairy,katori,mishti doi|sweet curd|meetha dahi|মিষ্টি দই,Composite
+paneer,Paneer,usda:2705740,dairy,g,paneer|cottage cheese|पनीर|ছানা|chhana|chana (bengali paneer),USDA FNDDS; carbs and sugar (~23 g/100 g) look wrong for paneer: needs dietitian or IFCT value
+salted_lassi,Chaas / salted lassi,indb:ASC022,dairy,glass,chaas|chhaas|buttermilk|mattha|salted lassi|chaach|छाछ|मट्ठा|ঘোল|ghol,
+sweet_lassi,Sweet lassi,comp:sweet_lassi,dairy,glass,lassi|sweet lassi|meethi lassi|लस्सी,Composite: INDB sweet lassi has very little sugar
+banana_shake,Banana milkshake,indb:ASC016,beverage,glass,banana shake|banana milkshake|milkshake|बनाना शेक,
+cucumber_raita,Raita,indb:ASC273,salad_raita,katori,raita|cucumber raita|kheera raita|रायता,
+green_salad,Green salad,indb:BFP301,salad_raita,katori,salad|green salad|kachumber|kachumbar|सलाद|স্যালাড,
+sprouts_salad,Sprouts salad,indb:ASC259,salad_raita,katori,sprouts|sprouted moong|moong sprouts|sprouts salad|स्प्राउट्स,
+fruit_salad,Fruit salad,indb:ASC265,fruit,katori,fruit salad|fruit chaat|फ्रूट सलाद,
+banana,Banana,usda:173944,fruit,piece,banana|kela|kola|केला|কলা,
+apple,Apple,usda:171688,fruit,piece,apple|seb|saib|apel|सेब|আপেল,
+mango,Mango,usda:169910,fruit,piece,mango|aam|आम|আম,
+papaya,Papaya,usda:169926,fruit,katori,papaya|papita|pepe|पपीता|পেঁপে,
+orange,Orange,usda:169097,fruit,piece,orange|santra|narangi|komla|संतरा|কমলা,
+guava,Guava,usda:173044,fruit,piece,guava|amrood|peyara|अमरूद|পেয়ারা,
+grapes,Grapes,usda:174683,fruit,katori,grapes|angoor|angur|अंगूर|আঙুর,
+watermelon,Watermelon,usda:167765,fruit,katori,watermelon|tarbooz|tormuj|तरबूज|তরমুজ,
+pomegranate,Pomegranate,usda:169134,fruit,katori,pomegranate|anar|bedana|अनार|বেদানা,
+peanuts,Peanuts (roasted),usda:173806,nuts,handful,peanuts|moongphali|mungfali|chinabadam|groundnut|मूंगफली|চিনাবাদাম,
+almonds,Almonds,usda:170567,nuts,piece,almonds|almond|badam|बादाम|কাঠবাদাম,Piece = one almond
+cashews,Cashews,usda:170162,nuts,piece,cashew|cashews|kaju|काजू|কাজু,Piece = one cashew
+walnuts,Walnuts,usda:170187,nuts,piece,walnut|walnuts|akhrot|अखरोट,Piece = one walnut half
+flaxseed,Flaxseed,usda:169414,nuts,tbsp,flaxseed|flax seeds|alsi|अलसी,
+chia,Chia seeds,usda:170554,nuts,tbsp,chia|chia seeds|चिया,
+coconut,Fresh coconut,usda:170169,nuts,g,coconut|nariyal|narkel|नारियल|নারকেল,
+ghee,Ghee,usda:173412,fat,tsp,ghee|desi ghee|ghi|घी|ঘি,
+butter,Butter,usda:173410,fat,tsp,butter|makhan|मक्खन|মাখন,
+oil,Cooking oil (refined),usda:171411,fat,tsp,oil|refined oil|cooking oil|vegetable oil|soybean oil|sunflower oil|तेल|তেল,
+mustard_oil,Mustard oil,usda:172337,fat,tsp,mustard oil|sarson ka tel|sorsher tel|सरसों का तेल|সর্ষের তেল,
+coconut_oil,Coconut oil,usda:171412,fat,tsp,coconut oil|नारियल तेल,
+sugar,Sugar,usda:169655,sugar,tsp,sugar|cheeni|chini|shakkar|चीनी|চিনি,
+jaggery,Jaggery,usda:168833,sugar,tsp,jaggery|gur|gud|गुड़|গুড়,USDA brown sugar as the closest match
+honey,Honey,usda:169640,sugar,tsp,honey|shahad|madhu|शहद|মধু,
+chai,Tea with milk and sugar,comp:chai,beverage,cup,chai|tea|cha|milk tea|masala chai|चाय|চা,Composite: about 2 tsp sugar per cup
+chai_no_sugar,Tea with milk (no sugar),comp:chai_no_sugar,beverage,cup,tea without sugar|chai without sugar|sugar free chai|bina cheeni chai|चीनी के बिना चाय,Composite
+black_tea,Black / green tea (no sugar),usda:173227,beverage,cup,black tea|green tea|lemon tea|liquor cha|লিকার চা,
+coffee_milk,Coffee with milk and sugar,comp:coffee_milk,beverage,cup,coffee|milk coffee|filter coffee|कॉफी|কফি,Composite
+black_coffee,Black coffee (no sugar),usda:171890,beverage,cup,black coffee|americano|espresso,
+cola,Cola / soft drink,usda:174852,beverage,glass,cola|coke|pepsi|soft drink|cold drink|thums up|कोल्ड ड्रिंक,
+orange_juice,Fruit juice,usda:169098,beverage,glass,juice|orange juice|fruit juice|जूस,
+coconut_water,Coconut water,usda:174831,beverage,glass,coconut water|nariyal pani|daab|डाब|ডাবের জল,
+nimbu_pani,Nimbu pani / lemonade,indb:ASC008,beverage,glass,nimbu pani|lemonade|shikanji|lemon water|नींबू पानी,
+jaljeera,Jaljeera,indb:BFP024,beverage,glass,jaljeera|jal jeera|जलजीरा,
+beer,Beer,usda:168746,alcohol,bottle,beer|बीयर,Bottle = 330 ml
+whisky,Whisky / rum / vodka,usda:171919,alcohol,peg,whisky|whiskey|rum|vodka|gin|daaru|peg|व्हिस्की,Peg = 30 ml
+wine,Wine,usda:173190,alcohol,glass,wine|red wine|white wine|वाइन,
+rasgulla,Rasgulla,indb:BFP392,sweet,piece,rasgulla|rosogolla|roshogolla|rasagola|रसगुल्ला|রসগোল্লা,
+besan_ladoo,Besan ladoo,indb:ASC343,sweet,piece,ladoo|laddu|besan ladoo|लड्डू|নাড়ু,
+rice_kheer,Kheer / payesh,indb:ASC282,sweet,katori,kheer|payesh|payasam|rice kheer|खीर|পায়েস,
+gajar_halwa,Gajar halwa,indb:ASC295,sweet,katori,gajar halwa|carrot halwa|गाजर का हलवा,
+suji_halwa,Suji halwa,indb:ASC293,sweet,katori,halwa|suji halwa|sheera|सूजी हलवा|মোহনভোগ|mohanbhog,
+cucumber,Cucumber,usda:168409,raw_veg,piece,cucumber|kheera|shosha|खीरा|শসা,
+tomato,Tomato,usda:170457,raw_veg,piece,tomato|tamatar|टमाटर|টমেটো,
+onion,Onion,usda:170000,raw_veg,piece,onion|pyaz|pyaaz|peyaj|प्याज|পেঁয়াজ,
+carrot,Carrot,usda:170393,raw_veg,piece,carrot|gajar|गाजर|গাজর,
+boiled_potato,Boiled potato,usda:170440,raw_veg,piece,boiled potato|aloo boiled|ubla aloo|alu seddho|আলু সেদ্ধ,
+sweet_potato,Sweet potato (boiled),usda:168484,raw_veg,piece,sweet potato|shakarkandi|ranga alu|शकरकंद|রাঙা আলু,

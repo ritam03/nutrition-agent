@@ -7,6 +7,7 @@ ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy
 
 COPY pyproject.toml uv.lock ./
 COPY packages/engine packages/engine
+COPY packages/fooddb packages/fooddb
 COPY apps/api apps/api
 RUN uv sync --frozen --no-dev --package nutrition-api
 

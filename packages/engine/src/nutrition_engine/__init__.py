@@ -38,6 +38,7 @@ from .models import (
     TrendPoint,
     UnsafeTargetWeight,
 )
+from .nutrients import FoodNutrients, Nutrients, nutrients_for, total_nutrients
 from .safety import screen
 from .targets import compute_targets
 from .weekly import (
@@ -57,6 +58,10 @@ __all__ = [
     "BmiCategory",
     "Condition",
     "DayLog",
+    "FoodNutrients",
+    "Nutrients",
+    "nutrients_for",
+    "total_nutrients",
     "Gender",
     "Goal",
     "GoalType",

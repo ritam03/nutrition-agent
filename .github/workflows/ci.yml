@@ -17,6 +17,10 @@ jobs:
       - run: uv run ruff check .
       - name: Engine tests (coverage >= 95%)
         run: uv run pytest packages/engine
+      - name: Download INDB and build the food database
+        run: uv run fooddb-download && uv run fooddb-build
+      - name: Food database tests
+        run: uv run pytest packages/fooddb --cov=nutrition_fooddb --cov-fail-under=90
       - name: API tests
         run: uv run pytest apps/api
 
