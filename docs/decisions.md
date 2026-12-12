@@ -70,6 +70,7 @@ The current build hides 134 of 1,014 INDB entries.
 - Replies that contain calorie or nutrient numbers are regenerated once; if they still contain numbers, those sentences are removed.
 - The user reviews the extracted usual day (they can edit amounts and remove items) before it is saved; foods not in the database are kept for the plan step to estimate.
 - Exit check: `uv run interview-eval` runs 10 personas (English, Hinglish, Bengali; referrals; Jain, vegan, hostel; a self-correction) against Gemini, with a cheaper Gemini model playing each user.
+- **Medicines (confirmed by the owner, 2026-12-12):** any regular prescription medicine that can change weight or appetite (steroids, insulin, antidepressants, antipsychotics, thyroid medicine, anti-epileptics) is referred; when unsure, the agent refers. Vitamins are not.
 - Local development can sign in without Supabase (`DEV_AUTH=true`); the API refuses this whenever `SUPABASE_URL` is set.
 
 ## Awaiting the dietitian review (provisional)
@@ -85,4 +86,3 @@ The current build hides 134 of 1,014 INDB entries.
 | Fish | USDA carp for rohu / katla | Closest freshwater fish in USDA |
 | Jaggery | USDA brown sugar | Not in USDA |
 | Energy-density threshold | 550 kcal/100 g | Real dishes, even ladoo (~500), stay below |
-| Medicines in the interview | Any regular prescription medicine that can change weight or appetite (steroids, insulin, antidepressants, antipsychotics, thyroid medicine, anti-epileptics) is flagged and referred; when unsure, the agent flags it. Vitamins are not flagged | Cautious default until reviewed |
