@@ -1,0 +1,17 @@
+[project]
+name = "nutrition-engine"
+version = "0.1.0"
+description = "Pure, deterministic calorie and nutrition engine for the Nutrition Agent. No I/O."
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nutrition_engine"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=nutrition_engine --cov-report=term-missing --cov-fail-under=95"

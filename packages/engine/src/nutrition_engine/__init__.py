@@ -1,0 +1,92 @@
+"""Nutrition engine: every calorie, macro, target and limit in the product comes from here.
+
+Pure functions, no I/O. Rules: docs/calorie-engine.md and docs/PRD.md (E1-E13).
+"""
+
+from .constants import FORMULA_VERSION
+from .energy import (
+    bmi,
+    bmi_category,
+    bmr,
+    calorie_floor,
+    healthy_weight_range,
+    suggest_target_weight,
+    tdee,
+)
+from .models import (
+    ActivityLevel,
+    AdaptiveTdee,
+    Audit,
+    BmiCategory,
+    Condition,
+    DayLog,
+    Gender,
+    Goal,
+    GoalType,
+    HealthScreen,
+    LimitingRule,
+    LogStatus,
+    Pace,
+    Person,
+    PlanDecision,
+    Rebalance,
+    RecalcReason,
+    ReferralReason,
+    Screening,
+    TargetResult,
+    Targets,
+    TrendPoint,
+    UnsafeTargetWeight,
+)
+from .safety import screen
+from .targets import compute_targets
+from .weekly import (
+    adaptive_tdee,
+    maintenance_step_up,
+    rebalance_after_overage,
+    recalculation_due,
+    trend_weights,
+    weekly_budget,
+)
+
+__all__ = [
+    "FORMULA_VERSION",
+    "ActivityLevel",
+    "AdaptiveTdee",
+    "Audit",
+    "BmiCategory",
+    "Condition",
+    "DayLog",
+    "Gender",
+    "Goal",
+    "GoalType",
+    "HealthScreen",
+    "LimitingRule",
+    "LogStatus",
+    "Pace",
+    "Person",
+    "PlanDecision",
+    "RecalcReason",
+    "Rebalance",
+    "ReferralReason",
+    "Screening",
+    "TargetResult",
+    "Targets",
+    "TrendPoint",
+    "UnsafeTargetWeight",
+    "adaptive_tdee",
+    "bmi",
+    "bmi_category",
+    "bmr",
+    "calorie_floor",
+    "compute_targets",
+    "healthy_weight_range",
+    "maintenance_step_up",
+    "rebalance_after_overage",
+    "recalculation_due",
+    "screen",
+    "suggest_target_weight",
+    "tdee",
+    "trend_weights",
+    "weekly_budget",
+]
