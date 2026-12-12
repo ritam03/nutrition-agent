@@ -43,7 +43,7 @@ def _match_item(db: FoodDatabase, item: ProfileItemIn) -> m.ProfileMealItem:
     return row
 
 
-def _out(profile: m.FoodProfile) -> FoodProfileOut:
+def profile_out(profile: m.FoodProfile) -> FoodProfileOut:
     return FoodProfileOut(
         id=profile.id, version=profile.version, created_at=profile.created_at,
         data=profile.data, items=[ProfileItemOut.model_validate(i) for i in profile.items],
@@ -53,6 +53,11 @@ def _out(profile: m.FoodProfile) -> FoodProfileOut:
 @router.post("", response_model=FoodProfileOut, status_code=status.HTTP_201_CREATED)
 def create_profile(body: FoodProfileIn, me: CurrentUser = Depends(current_user),
                    session: Session = Depends(get_session)) -> FoodProfileOut:
+    return profile_out(save_profile(session, me, body))
+
+
+def save_profile(session: Session, me: CurrentUser, body: FoodProfileIn) -> m.FoodProfile:
+    """Match items to foods and store a new profile version (also used by the interview)."""
     user_or_404(session, me)
     if body.conversation_id is not None:
         conv = session.get(m.Conversation, body.conversation_id)
@@ -68,7 +73,7 @@ def create_profile(body: FoodProfileIn, me: CurrentUser = Depends(current_user),
     session.add(profile)
     session.commit()
     session.refresh(profile)
-    return _out(profile)
+    return profile
 
 
 @router.get("/latest", response_model=FoodProfileOut)
@@ -77,4 +82,4 @@ def get_latest(me: CurrentUser = Depends(current_user),
     profile = latest_profile(session, me.id)
     if profile is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "no food profile yet")
-    return _out(profile)
+    return profile_out(profile)

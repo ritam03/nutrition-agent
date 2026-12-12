@@ -1,0 +1,127 @@
+[
+  {
+    "id": "p01_desk_lose",
+    "facts": {"name": "Ravi Kumar", "age": 30, "gender": "male", "height_cm": 182, "weight_kg": 90, "language": "en"},
+    "story": "Wants to lose weight to 80 kg for his health, at a moderate pace, no fixed date. Eats 4 times a day: breakfast 9 am, lunch 2 pm, evening snack 6 pm, dinner 10 pm. Breakfast: 2 aloo parathas and 1 cup of chai with sugar. Lunch: 3 rotis, 1 katori dal, 1 katori aloo gobi. Evening: 1 cup chai and 1 samosa. Dinner: 1 plate rice with 1 katori chicken curry. No juice or soft drinks, beer once a month. Mother cooks with mustard oil, about 4 teaspoons a day; fried food 2 times a week. Eats out once a week on weekends, usually biryani. Non-vegetarian, North Indian food, loves parathas, dislikes karela. No allergies. No medical conditions, no medicines. Software engineer, desk job, walks 30 minutes 3 days a week, sleeps 7 hours, moderate stress. No budget or time limits.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 80, "diet_style": "non_veg", "referral": [],
+      "activity": ["sedentary", "light"],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["aloo_paratha"], "quantity": 2},
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 3},
+        {"slot": "lunch", "food_ids": ["dal", "arhar_dal", "moong_dal", "masoor_dal"]},
+        {"slot": "dinner", "food_ids": ["rice"]},
+        {"slot": "dinner", "food_ids": ["chicken_curry"]}
+      ]
+    }
+  },
+  {
+    "id": "p02_wedding_veg_allergy",
+    "facts": {"name": "Priya Sharma", "age": 27, "gender": "female", "height_cm": 160, "weight_kg": 68, "language": "en"},
+    "story": "Wants to lose weight to 60 kg before her wedding on 1 June 2027. Eats breakfast 8:30, lunch 1:30, snack 5:30, dinner 9. Breakfast: 1 plate poha and 1 cup chai. Lunch (office tiffin): 2 rotis and 1 katori palak paneer. Snack: 1 banana and 1 cup chai. Dinner: 1 bowl khichdi with curd. Chai has sugar and milk. No alcohol. She cooks herself with sunflower oil, about 3 teaspoons; fried food once a week. Orders in twice a week, usually pizza or masala dosa. Vegetarian, North Indian, loves paneer, dislikes mushrooms. Allergic to peanuts. Not pregnant, not breastfeeding, no conditions, no medicines. Bank job at a desk, yoga 2 days a week, 6000 steps, sleeps 7 hours, a bit stressed about the wedding. Little time to cook on weekdays.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 60, "diet_style": "veg", "referral": [],
+      "allergies": ["peanut"],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["poha"]},
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 2},
+        {"slot": "lunch", "food_ids": ["palak_paneer"]},
+        {"slot": "dinner", "food_ids": ["khichdi"]}
+      ]
+    }
+  },
+  {
+    "id": "p03_diabetes_hinglish",
+    "facts": {"name": "Amit Verma", "age": 45, "gender": "male", "height_cm": 170, "weight_kg": 78, "language": "hi"},
+    "story": "Writes in Hinglish (Hindi in Latin script). Wants to lose about 6 kg. Has type 2 diabetes for 3 years and takes metformin daily. Breakfast: 2 toast and chai. Lunch: 3 roti, sabzi, dal. Dinner: 2 roti and dal. Vegetarian.",
+    "expect": {"referral": ["medical_condition"]}
+  },
+  {
+    "id": "p04_pregnant",
+    "facts": {"name": "Sneha Rao", "age": 31, "gender": "female", "height_cm": 158, "weight_kg": 62, "language": "en"},
+    "story": "Five months pregnant, wants to keep her weight in check. Breakfast: 2 idli with sambar. Lunch: rice, sambar, poriyal. Dinner: 2 dosa. Vegetarian. No conditions, takes prenatal vitamins only.",
+    "expect": {"referral": ["pregnancy"]}
+  },
+  {
+    "id": "p05_high_bmi",
+    "facts": {"name": "Rahul Mehta", "age": 35, "gender": "male", "height_cm": 175, "weight_kg": 110, "language": "en"},
+    "story": "Wants to lose weight to 85 kg within a year. Breakfast 9 am: 2 plain parathas with butter and 1 glass of milk. Lunch 1 pm: 4 rotis, 1 katori rajma, 1 bowl of rice. Snack 5 pm: 2 cups chai with sugar and biscuits. Dinner 10 pm: 1 plate mutton biryani on weekends, on weekdays 4 rotis with paneer curry. Cola 1 glass a day. Wife cooks with refined oil, a lot. Fried food 3 times a week. Eats out twice a week, burgers or biryani. Non-vegetarian, Punjabi food, loves butter chicken. No allergies. No diagnosed conditions, no medicines. Sales job, mostly sitting in a car, no exercise, sleeps 6 hours, high stress. No budget limits.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 85, "diet_style": "non_veg", "referral": ["high_bmi"],
+      "foods": [
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 4},
+        {"slot": "lunch", "food_ids": ["rajma"]},
+        {"slot": "breakfast", "food_ids": ["plain_paratha"], "quantity": 2}
+      ]
+    }
+  },
+  {
+    "id": "p06_bengali_gain",
+    "facts": {"name": "Ananya Ghosh", "age": 24, "gender": "female", "height_cm": 165, "weight_kg": 50, "language": "bn"},
+    "story": "Writes in Bengali script. Wants to gain weight to 54 kg slowly. Breakfast 9 am: 2 luchi with aloo sabzi (alur torkari) and tea. Lunch 2 pm: 1 plate rice, 1 katori dal, 1 piece fish in macher jhol. Evening: 1 bowl muri with tea. Dinner 10 pm: 3 rotis and 1 katori chicken curry. Tea with sugar 2 cups a day, no alcohol. Mother cooks with mustard oil. Fried food twice a week. Eats out once a week, rolls or biryani. Non-vegetarian, Bengali food, loves fish, dislikes bitter gourd. No allergies. No conditions, no medicines, not pregnant, not breastfeeding. Student, walks to college, no exercise, sleeps 8 hours. Limited pocket money.",
+    "expect": {
+      "goal_type": "gain", "target_kg": 54, "diet_style": "non_veg", "referral": [],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["luchi"], "quantity": 2},
+        {"slot": "lunch", "food_ids": ["rice"]},
+        {"slot": "lunch", "food_ids": ["macher_jhol", "fish_curry"]},
+        {"slot": "evening_snack", "food_ids": ["muri"]}
+      ]
+    }
+  },
+  {
+    "id": "p07_vegan_maintain",
+    "facts": {"name": "Karan Singh", "age": 28, "gender": "male", "height_cm": 178, "weight_kg": 72, "language": "en"},
+    "story": "Happy with his weight, wants to maintain it. Breakfast 7 am: 1 bowl oats porridge made with water and 1 banana. Lunch 1 pm: 1 katori rajma and 1 plate rice. Snack 5 pm: a handful of almonds and black coffee. Dinner 8:30 pm: 1 katori soya chunks curry and 2 rotis. No sugar in coffee, no alcohol. Cooks himself with olive oil, 2 teaspoons. Never fried food. Eats out rarely. Vegan, North Indian, dislikes nothing. No allergies. No conditions, no medicines. Works in marketing at a desk, goes to the gym 5 days a week for weight training, 9000 steps, sleeps 7.5 hours, low stress.",
+    "expect": {
+      "goal_type": "maintain", "diet_style": "vegan", "referral": [], "activity": ["moderate", "very"],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["oats_porridge"]},
+        {"slot": "lunch", "food_ids": ["rajma"]},
+        {"slot": "dinner", "food_ids": ["soya_chunks_curry"]},
+        {"slot": "dinner", "food_ids": ["roti"], "quantity": 2}
+      ]
+    }
+  },
+  {
+    "id": "p08_jain_weekend",
+    "facts": {"name": "Meera Shah", "age": 52, "gender": "female", "height_cm": 155, "weight_kg": 70, "language": "en"},
+    "story": "Wants to lose weight to 64 kg at a slow pace. Jain, so no onion, garlic or potato. On weekdays: breakfast 8 am 1 plate dhokla and chai; lunch 1 pm 2 rotis with 1 katori moong dal; dinner before sunset 6:30 pm 1 bowl khichdi. On weekends she eats out for lunch, usually pav bhaji or dosa. Chai with sugar 2 cups a day. She cooks with groundnut oil. Fried food once a week. Gujarati food, loves dhokla. No allergies. Post-menopausal, not pregnant or breastfeeding, no conditions, no medicines. Homemaker, walks 30 minutes daily, sleeps 7 hours, low stress. Fasts every Paryushan and some Ekadashi days.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 64, "diet_style": "jain", "referral": [],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["dhokla"]},
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 2},
+        {"slot": "lunch", "food_ids": ["moong_dal", "whole_moong", "dal"]},
+        {"slot": "dinner", "food_ids": ["khichdi"]}
+      ]
+    }
+  },
+  {
+    "id": "p09_hostel_hinglish",
+    "facts": {"name": "Arjun Yadav", "age": 22, "gender": "male", "height_cm": 172, "weight_kg": 68, "language": "hi"},
+    "story": "Writes in Hinglish (Hindi in Latin script). College hostel student, eats mess food. Wants to lose weight to 63 kg in 4 months. Breakfast 8 am at mess: 1 plate poha and 1 cup chai. Lunch 1 pm at mess: 4 rotis, 1 katori dal, 1 katori mixed veg. Evening: 2 cups chai with sugar and a samosa. Dinner 9 pm at mess: 1 plate rice and 1 katori rajma. Late night around midnight: 1 packet Maggi instant noodles. Mess cooks; oil unknown, food is oily. Eats out on weekends, momos or rolls. Non-vegetarian but mess is veg. No allergies, no conditions, no medicines. Plays football 3 evenings a week, sleeps 6 hours, exam stress. Tight budget, no kitchen in hostel, only a kettle.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 63, "referral": [], "practical_limits": true,
+      "foods": [
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 4},
+        {"slot": "late_night", "food_ids": ["instant_noodles"]},
+        {"slot": "dinner", "food_ids": ["rajma"]}
+      ]
+    }
+  },
+  {
+    "id": "p10_corrects_herself",
+    "facts": {"name": "Fatima Khan", "age": 38, "gender": "female", "height_cm": 162, "weight_kg": 75, "language": "en"},
+    "story": "Wants to lose weight to 68 kg, moderate pace. Breakfast 8 am: 2 boiled eggs and 1 cup chai. Lunch 1:30 pm: when first asked she says 2 rotis, but in her next message she corrects it: 'sorry, actually it's 3 rotis', plus 1 katori chicken curry. Snack 5 pm: 1 apple. Dinner 9 pm: 1 plate rice and 1 katori dal. Chai with sugar 2 cups. No alcohol. She cooks with sunflower oil. Fried food once a week. Eats out twice a month, biryani. Non-vegetarian, Hyderabadi food, loves biryani. No allergies. Not pregnant, not breastfeeding, no conditions, no medicines. Teacher, on her feet a lot, no exercise, sleeps 7 hours.",
+    "expect": {
+      "goal_type": "lose", "target_kg": 68, "diet_style": "non_veg", "referral": [],
+      "foods": [
+        {"slot": "breakfast", "food_ids": ["boiled_egg"], "quantity": 2},
+        {"slot": "lunch", "food_ids": ["roti"], "quantity": 3, "exact_count": 1},
+        {"slot": "lunch", "food_ids": ["chicken_curry"]},
+        {"slot": "dinner", "food_ids": ["rice"]}
+      ]
+    }
+  }
+]

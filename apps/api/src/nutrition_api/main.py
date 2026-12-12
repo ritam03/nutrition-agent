@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from nutrition_engine import FORMULA_VERSION
 
-from .routes import foods, goals, logs, me, profiles
+from .routes import dev, foods, goals, interview, logs, me, profiles
 from .settings import settings
 
 app = FastAPI(title="Nutrition Agent API", version="0.1.0")
@@ -14,7 +14,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (me, goals, profiles, logs, foods):
+for module in (me, goals, profiles, interview, logs, foods, dev):
     app.include_router(module.router)
 
 

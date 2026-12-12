@@ -26,6 +26,10 @@ services:
       DATABASE_URL: postgresql+psycopg://nutrition:nutrition@db:5432/nutrition
       REDIS_URL: redis://redis:6379/0
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      # Without Supabase, local sign-in uses DEV_AUTH (see .env.example).
+      SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-local-dev-secret-change-me-32-bytes!}
+      DEV_AUTH: ${DEV_AUTH:-false}
     ports: ["8000:8000"]
     depends_on:
       db: {condition: service_healthy}
@@ -36,6 +40,8 @@ services:
       context: apps/web
       args:
         NEXT_PUBLIC_API_URL: http://localhost:8000
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
     ports: ["3000:3000"]
     depends_on: [api]
 

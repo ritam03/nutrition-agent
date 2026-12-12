@@ -218,9 +218,16 @@ class Conversation(Base):
     id: Mapped[uuid.UUID] = _uuid()
     user_id: Mapped[uuid.UUID] = _user_fk()
     type: Mapped[str] = mapped_column(String(12))  # interview|log|review|chat
-    transcript: Mapped[str] = mapped_column(Text, default="")
-    extracted: Mapped[dict | None] = mapped_column(JSON)
+    status: Mapped[str] = mapped_column(String(12), default="open",
+                                        server_default="open")  # open | complete
+    transcript: Mapped[str] = mapped_column(Text, default="")  # voice (M7)
+    # Chat turns: [{"role": "user"|"agent", "text": ...}]
+    messages: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")
+    extracted: Mapped[dict | None] = mapped_column(JSON)  # agent state, e.g. InterviewState
     created_at: Mapped[datetime] = _created()
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True),
+                                                 server_default=func.now(),
+                                                 onupdate=func.now())
 
 
 class Alert(Base):

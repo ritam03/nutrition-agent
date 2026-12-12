@@ -31,6 +31,7 @@ Product decisions and provisional values: docs/decisions.md.
 - `uv run fooddb-build --usda-snapshot` after adding a USDA food to the curated data
 - API tests need Postgres: `docker compose up -d db` (host port 15432); they create and migrate `nutrition_test`
 - Migrations: `cd apps/api && uv run alembic revision --autogenerate -m "..."` / `uv run alembic upgrade head`; new tables must enable row-level security in the migration
+- `uv run interview-eval [--only p01]` runs the live interview personas against Gemini (not in CI; free-tier quota)
 - `uv run ruff check .`
 - `cd apps/web && npm run dev` / `npm run lint` / `npm run build`
 - `docker compose up` runs Postgres, Redis, API and web locally
@@ -38,6 +39,8 @@ Product decisions and provisional values: docs/decisions.md.
 ## Working rules
 - Write tests first for engine code. Run all tests before saying a task is done.
 - Agent outputs use Pydantic schemas; validate every LLM response.
+- All LLM calls go through apps/api/src/nutrition_api/llm.py (the `LLM` protocol); tests use the scripted fake in apps/api/tests/fakes.py, never the real API.
+- Free tier: one LLM call per user turn where possible. Code, not the model, decides completeness, safety and every number.
 - Secrets live in .env only.
 - Keep functions small and typed. Explain non-obvious choices in comments.
 - Update this file when we agree on a new rule.

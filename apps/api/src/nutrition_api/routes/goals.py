@@ -48,6 +48,11 @@ def _record_referrals(session: Session, me: CurrentUser, reasons: list[str]) -> 
 @router.post("/goals", response_model=GoalOut)
 def set_goal(body: GoalIn, me: CurrentUser = Depends(current_user),
              session: Session = Depends(get_session)) -> GoalOut:
+    return apply_goal(session, me, body)
+
+
+def apply_goal(session: Session, me: CurrentUser, body: GoalIn) -> GoalOut:
+    """Run a goal through the engine and store it (also used when an interview finishes)."""
     user = user_or_404(session, me)
     weight = latest_weight(session, me.id)
     if weight is None:

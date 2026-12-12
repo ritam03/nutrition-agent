@@ -61,6 +61,17 @@ The current build hides 134 of 1,014 INDB entries.
 - Users under 18 are refused at sign-up and nothing is stored.
 - Locally Postgres runs on host port 15432 (5432 is often taken by a local install).
 
+## Onboarding interview (M4)
+
+- Text chat first (voice in M7). One Gemini call per user message returns both the reply and the facts the user gave, to stay inside the free tier (about 10 calls a minute and a few hundred a day). The greeting is fixed text, so it needs no call.
+- The model only writes words and records facts the user said. Code matches foods and computes grams, decides when the interview is complete, and runs the engine's safety screen after every turn.
+- Goal, usual day and health cannot be skipped. Other topics can be marked "prefer not to say". "Answered" is checked against the data: a weight-loss goal needs a target and a date or pace; women are asked about pregnancy and breastfeeding; a named medicine needs to be classified.
+- A referral (medical condition, weight-affecting medicine, pregnancy) ends the interview early with a kind explanation. A BMI of 35 or more lets the interview continue, but no weight loss is promised.
+- Replies that contain calorie or nutrient numbers are regenerated once; if they still contain numbers, those sentences are removed.
+- The user reviews the extracted usual day (they can edit amounts and remove items) before it is saved; foods not in the database are kept for the plan step to estimate.
+- Exit check: `uv run interview-eval` runs 10 personas (English, Hinglish, Bengali; referrals; Jain, vegan, hostel; a self-correction) against Gemini, with a cheaper Gemini model playing each user.
+- Local development can sign in without Supabase (`DEV_AUTH=true`); the API refuses this whenever `SUPABASE_URL` is set.
+
 ## Awaiting the dietitian review (provisional)
 
 | Item | Current value | Why |
@@ -74,3 +85,4 @@ The current build hides 134 of 1,014 INDB entries.
 | Fish | USDA carp for rohu / katla | Closest freshwater fish in USDA |
 | Jaggery | USDA brown sugar | Not in USDA |
 | Energy-density threshold | 550 kcal/100 g | Real dishes, even ladoo (~500), stay below |
+| Medicines in the interview | Any regular prescription medicine that can change weight or appetite (steroids, insulin, antidepressants, antipsychotics, thyroid medicine, anti-epileptics) is flagged and referred; when unsure, the agent flags it. Vitamins are not flagged | Cautious default until reviewed |
