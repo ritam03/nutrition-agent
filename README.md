@@ -29,6 +29,9 @@ uv run pytest packages/engine   # engine tests, coverage >= 95%
 uv run fooddb-download          # INDB data (not committed: no licence file upstream)
 uv run fooddb-build             # builds data/processed/foods.json
 uv run pytest packages/fooddb
+docker compose up -d db redis   # Postgres on :15432, Redis on :6379
+uv run pytest apps/api          # uses a nutrition_test database
+(cd apps/api && uv run alembic upgrade head)
 uv run uvicorn nutrition_api.main:app --reload   # API on :8000
 
 cd apps/web && npm install && npm run dev        # web on :3000
@@ -41,7 +44,7 @@ Or everything at once: `docker compose up`.
 - [x] M0 Repo scaffold, CI
 - [x] M1 Calorie engine (E1-E10)
 - [x] M2 Food database (INDB, USDA) and nutrient calculator
-- [ ] M3 Database schema, API, auth
+- [x] M3 Database schema, API, auth
 - [ ] M4 Onboarding interview (text chat first)
 - [ ] M5 Plan optimiser and diet chart
 - [ ] M6 Logging

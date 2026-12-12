@@ -1,4 +1,4 @@
-# Local development only. Production uses Supabase, Upstash, Render and Vercel free tiers.
+﻿# Local development only. Production uses Supabase, Upstash, Render and Vercel free tiers.
 services:
   db:
     image: postgres:16-alpine
@@ -6,7 +6,8 @@ services:
       POSTGRES_USER: nutrition
       POSTGRES_PASSWORD: nutrition
       POSTGRES_DB: nutrition
-    ports: ["5432:5432"]
+    # Host port 15432: many dev machines already run Postgres on 5432.
+    ports: ["15432:5432"]
     volumes: [pgdata:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U nutrition"]

@@ -29,6 +29,8 @@ Product decisions and provisional values: docs/decisions.md.
 - `uv sync --all-packages` then `uv run pytest packages/engine` / `uv run pytest apps/api`
 - `uv run fooddb-download && uv run fooddb-build` then `uv run pytest packages/fooddb`
 - `uv run fooddb-build --usda-snapshot` after adding a USDA food to the curated data
+- API tests need Postgres: `docker compose up -d db` (host port 15432); they create and migrate `nutrition_test`
+- Migrations: `cd apps/api && uv run alembic revision --autogenerate -m "..."` / `uv run alembic upgrade head`; new tables must enable row-level security in the migration
 - `uv run ruff check .`
 - `cd apps/web && npm run dev` / `npm run lint` / `npm run build`
 - `docker compose up` runs Postgres, Redis, API and web locally

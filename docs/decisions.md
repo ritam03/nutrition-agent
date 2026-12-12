@@ -48,6 +48,19 @@ The current build hides 134 of 1,014 INDB entries.
 
 **Core list** (`data/core_foods.csv`). 158 everyday foods with English, Hindi and Bengali aliases (Latin script and native script), a default unit, and the best source for each. A core food can never point at a flagged record: the build fails.
 
+**Paneer** uses USDA FNDDS 2705740 for now, although its sugar value (23 g/100 g) is implausible. Confirmed by the owner on 2026-12-12; revisit when a better source is found.
+
+## Database, API and auth (M3)
+
+- **Login: email OTP only** (Supabase Auth), confirmed 2026-12-12. No phone OTP: SMS is not on a free tier.
+- The API checks Supabase tokens itself: with the project's public keys (`SUPABASE_URL`) in production, or the HS256 secret locally.
+- Every table has row-level security switched on with no policies, so Supabase's public REST API cannot read it. Only the API (which owns the database connection) reads and writes data.
+- Deleting a user deletes all their data (cascade). `GET /v1/me/export` returns everything we hold.
+- A log item stores a copy of its nutrients at the moment it was logged, so a later food-database fix does not rewrite history.
+- "Today" is the date in India (Asia/Kolkata). Logs can be added or edited for the last 7 days.
+- Users under 18 are refused at sign-up and nothing is stored.
+- Locally Postgres runs on host port 15432 (5432 is often taken by a local install).
+
 ## Awaiting the dietitian review (provisional)
 
 | Item | Current value | Why |
